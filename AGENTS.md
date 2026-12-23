@@ -4,7 +4,7 @@ These instructions are for agents and contributors changing an application creat
 
 ## FreeBSD roles and skills
 
-Use the [Unix engineer](.agents/roles/unix-engineer.md) as the default engineering perspective. For kernel work, also read the [kernel and driver engineer](.agents/roles/kernel-driver-engineer.md); for CLI, service, packaging, or GUI work, read the [Unix application engineer](.agents/roles/unix-application-engineer.md). Roles describe responsibilities, not independent agents or permission to delegate.
+Use the [Unix engineer](.agents/roles/unix-engineer.md) as the default engineering perspective. For kernel work, also read the [kernel and driver engineer](.agents/roles/kernel-driver-engineer.md); for CLI, service, packaging, or GUI work, read the [Unix application engineer](.agents/roles/unix-application-engineer.md). Roles define engineering responsibilities and decisions; skills provide task procedures. Shared planning, security, accessibility, provenance, and reporting rules live in this file. Roles are not independent agents or permission to delegate.
 
 Read only the skills needed for the task:
 
@@ -35,6 +35,8 @@ These repository-local skills use the `SKILL.md` format in `.agents/skills/`. Ag
 ## Treat FreeBSD as the target
 
 Linux success does not establish FreeBSD support. Before choosing APIs or claiming compatibility, identify and check the intended FreeBSD release, architecture, desktop, and installation path.
+
+FreeBSD is the primary target. Compare or support NetBSD and GhostBSD only when the task requires it, and verify each named system independently. Use [system research](.agents/skills/freebsd-system-research/SKILL.md) for release-specific API semantics, source lineage, and historical attribution.
 
 - Use portable interfaces where practical and isolate platform-specific behavior. Do not assume Linux APIs, GNU userland, Linux filesystem paths, systemd, or Linux package tools exist.
 - Check that native libraries and dependencies build and work on the stated FreeBSD target. Document platform gaps and exact build and run instructions.
