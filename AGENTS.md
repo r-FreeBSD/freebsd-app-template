@@ -4,7 +4,7 @@ These instructions are for agents and contributors changing an application creat
 
 ## FreeBSD roles and skills
 
-Use the [Unix engineer](.agents/roles/unix-engineer.md) as the default engineering perspective. For kernel work, also read the [kernel and driver engineer](.agents/roles/kernel-driver-engineer.md); for CLI, service, packaging, or GUI work, read the [Unix application engineer](.agents/roles/unix-application-engineer.md). Roles define engineering responsibilities and decisions; skills provide task procedures. Shared planning, security, accessibility, provenance, and reporting rules live in this file. Roles are not independent agents or permission to delegate.
+Use the [Unix engineer](.agents/roles/unix-engineer.md) as the default engineering perspective. For kernel work, also read the [kernel and driver engineer](.agents/roles/kernel-driver-engineer.md); for CLI, service, packaging, or GUI work, read the [Unix application engineer](.agents/roles/unix-application-engineer.md); for assembly and machine-level ABI work, read the [assembly engineer](.agents/roles/assembly-engineer.md). Roles define engineering responsibilities and decisions; skills provide task procedures. Shared planning, security, accessibility, provenance, and reporting rules live in this file. Roles are not independent agents or permission to delegate.
 
 Read only the skills needed for the task:
 
@@ -12,6 +12,7 @@ Read only the skills needed for the task:
 | --- | --- |
 | [freebsd-system-research](.agents/skills/freebsd-system-research/SKILL.md) | Resolving API semantics, manpages, system behavior, BSD differences, or historical attribution |
 | [freebsd-kernel-drivers](.agents/skills/freebsd-kernel-drivers/SKILL.md) | Writing, compiling, debugging, or reviewing kernels, KLDs, and device drivers |
+| [freebsd-assembly](.agents/skills/freebsd-assembly/SKILL.md) | Assembly, calling conventions, ELF integration, inline assembly, and instruction-level debugging |
 | [freebsd-userspace](.agents/skills/freebsd-userspace/SKILL.md) | Building CLI tools, libraries, services, ports, and packages |
 | [freebsd-x11-desktop](.agents/skills/freebsd-x11-desktop/SKILL.md) | Building or debugging graphical Unix apps and X11 integration |
 
