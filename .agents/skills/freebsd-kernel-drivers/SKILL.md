@@ -22,6 +22,6 @@ An out-of-tree KLD commonly uses `KMOD`, `SRCS`, and `.include <bsd.kmod.mk>`; i
 
 Build without installing first. Loading, unloading, installing, rebooting, or device passthrough requires a suitable authorized test target. Use a disposable VM with a snapshot, console access, and known-good kernel/module recovery; a jail shares the host kernel. Do not assume a compiled module matches the running kernel's ABI or options, or arrange automatic loading before validation.
 
-Exercise successful use, malformed requests, permission denial, allocation/attach failure, repeated lifecycle operations, concurrent access, and teardown with outstanding work as applicable. Add a focused regression or lifecycle test for new behavior. Use INVARIANTS/WITNESS, debugger, and crash dumps where appropriate; protect dump data. Real-device DMA, interrupts, suspend/resume, and calibration require hardware evidence.
+Exercise successful use, malformed requests, permission denial, allocation/attach failure, repeated lifecycle operations, concurrent access, and teardown with outstanding work as applicable. Use [native testing](../freebsd-native-testing/SKILL.md) for regression construction and [debugging](../freebsd-debugging/SKILL.md) for fault tracing and crash dumps. Real-device DMA, interrupts, suspend/resume, and calibration require hardware evidence.
 
 Report compilation, VM load/use/unload, and physical hardware acceptance separately. Include unresolved races or teardown gaps; successful compilation proves none of these runtime properties.
