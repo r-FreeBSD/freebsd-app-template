@@ -2,6 +2,21 @@
 
 These instructions are for agents and contributors changing an application created from this template. The README explains the app to people; this file explains how to plan, change, review, and verify its code.
 
+## FreeBSD roles and skills
+
+Use the [Unix engineer](.agents/roles/unix-engineer.md) as the default engineering perspective. For kernel work, also read the [kernel and driver engineer](.agents/roles/kernel-driver-engineer.md); for CLI, service, packaging, or GUI work, read the [Unix application engineer](.agents/roles/unix-application-engineer.md). Roles describe responsibilities, not independent agents or permission to delegate.
+
+Read only the skills needed for the task:
+
+| Skill | Use when |
+| --- | --- |
+| [freebsd-system-research](.agents/skills/freebsd-system-research/SKILL.md) | Resolving API semantics, manpages, system behavior, BSD differences, or historical attribution |
+| [freebsd-kernel-drivers](.agents/skills/freebsd-kernel-drivers/SKILL.md) | Writing, compiling, debugging, or reviewing kernels, KLDs, and device drivers |
+| [freebsd-userspace](.agents/skills/freebsd-userspace/SKILL.md) | Building CLI tools, libraries, services, ports, and packages |
+| [freebsd-x11-desktop](.agents/skills/freebsd-x11-desktop/SKILL.md) | Building or debugging graphical Unix apps and X11 integration |
+
+These repository-local skills use the `SKILL.md` format in `.agents/skills/`. Agents with compatible discovery can select them automatically or by name (for example, `$freebsd-kernel-drivers`); other tools should read the linked files explicitly. Role files are ordinary Markdown instructions, not tool-specific agent registrations. This file and applicable project instructions remain authoritative.
+
 ## Before changing code
 
 1. Read this file, the project README, and the relevant source, tests, packaging, and configuration. Check the working tree and trace the callers and data flow for the code you will change.
