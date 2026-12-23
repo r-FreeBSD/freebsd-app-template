@@ -8,6 +8,8 @@ Use the [Unix engineer](.agents/roles/unix-engineer.md) as the default engineeri
 
 Read only the skills needed for the task:
 
+System-wide networking, storage, jail, and performance work uses the Unix engineer role. Debugging and native testing use the existing role for the affected application, kernel, or assembly code.
+
 | Skill | Use when |
 | --- | --- |
 | [freebsd-system-research](.agents/skills/freebsd-system-research/SKILL.md) | Resolving API semantics, manpages, system behavior, BSD differences, or historical attribution |
@@ -15,6 +17,12 @@ Read only the skills needed for the task:
 | [freebsd-assembly](.agents/skills/freebsd-assembly/SKILL.md) | Assembly, calling conventions, ELF integration, inline assembly, and instruction-level debugging |
 | [freebsd-userspace](.agents/skills/freebsd-userspace/SKILL.md) | Building CLI tools, libraries, services, ports, and packages |
 | [freebsd-x11-desktop](.agents/skills/freebsd-x11-desktop/SKILL.md) | Building or debugging graphical Unix apps and X11 integration |
+| [freebsd-debugging](.agents/skills/freebsd-debugging/SKILL.md) | Diagnosing crashes, hangs, deadlocks, and incorrect behavior |
+| [freebsd-native-testing](.agents/skills/freebsd-native-testing/SKILL.md) | Building and running isolated native regression and integration tests |
+| [freebsd-performance](.agents/skills/freebsd-performance/SKILL.md) | Measuring bottlenecks and validating performance changes |
+| [freebsd-networking](.agents/skills/freebsd-networking/SKILL.md) | Interfaces, routing, DNS, IPv6, packet diagnosis, and recoverable configuration |
+| [freebsd-storage](.agents/skills/freebsd-storage/SKILL.md) | ZFS, UFS, GEOM, mounts, backups, and storage recovery |
+| [freebsd-jails](.agents/skills/freebsd-jails/SKILL.md) | Jail provisioning, VNET ownership, resource controls, and lifecycle |
 
 These repository-local skills use the `SKILL.md` format in `.agents/skills/`. Agents with compatible discovery can select them automatically or by name (for example, `$freebsd-kernel-drivers`); other tools should read the linked files explicitly. Role files are ordinary Markdown instructions, not tool-specific agent registrations. This file and applicable project instructions remain authoritative.
 
