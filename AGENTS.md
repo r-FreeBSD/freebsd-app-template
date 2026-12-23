@@ -62,9 +62,7 @@ Confirm that the facility exists on the target FreeBSD release and desktop sessi
 - Use **polkit** only for user-approved, narrowly defined privileged actions when a compatible FreeBSD service and agent are available. Validate every request inside the helper; never use polkit as a general privilege switch.
 - PAM authenticates identity, a wallet stores secrets, and polkit authorizes specific privileged actions. Do not substitute one for another. If a facility is unavailable, document the gap and choose an explicit safe alternative.
 
-## Make GUI changes fit the desktop and its users
-
-Use the active FreeBSD desktop's theme colors, widget styles, and system fonts. Prefer native theme integration and respond to appearance changes when supported. Avoid hard-coded palettes, forced styles, or bundled fonts unless a documented platform limitation requires a restrained fallback. Preserve contrast, focus visibility, and readable scaling.
+## Verify GUI accessibility
 
 Accessibility is part of correctness:
 
@@ -89,7 +87,7 @@ Before handoff:
 1. Run relevant formatting, static checks, and focused tests available in the project.
 2. Build on FreeBSD, or say clearly if the build was checked only on another system.
 3. Exercise the real workflow on the stated target when possible, including important failure and recovery paths.
-4. For a GUI, inspect the running app at useful display and text scales and check theme behavior, keyboard operation, and accessibility.
+4. For a GUI, inspect the running app at useful display and text scales and check keyboard operation and accessibility.
 5. For packaging changes, verify clean install, ordinary-user launch, and affected upgrade or removal behavior.
 
 Report evidence precisely: source review, tests, Linux build, FreeBSD build, FreeBSD runtime, GUI workflow, and package/install checks are different claims. Name the versions and environments checked, and list anything not checked. Review the final diff for unrelated edits, accidental secrets, missing attribution, and compatibility or data changes.
